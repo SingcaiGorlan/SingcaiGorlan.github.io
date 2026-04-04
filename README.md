@@ -1,2 +1,2 @@
-# SingcaiGorlan.github.io
-SingcaiGarlan's blog platform
+# 这是Gorlan的博客网站
+
